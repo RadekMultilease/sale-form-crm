@@ -1,0 +1,7 @@
+{
+  "name": "sale-form",
+  "serviceFile": "sale-form.plugin.service.ts",
+  "serviceClass": "SaleFormPluginService",
+  "version": "1.0.0",
+  "author": "radekczuj@gmail.com"
+}
